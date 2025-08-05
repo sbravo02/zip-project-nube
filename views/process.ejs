@@ -1,0 +1,18 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Results</title>
+</head>
+<body>
+  <% if (result) { %>
+    <h2>Result:</h2>
+    <p><strong>Place:</strong> <%= result.place %></p>
+    <p><strong>ZIP Codes:</strong> <%= result.zips.join(', ') %></p>
+  <% } else { %>
+    <h2>No results found.</h2>
+  <% } %>
+  <a href="/">Back</a>
+</body>
+</html>
